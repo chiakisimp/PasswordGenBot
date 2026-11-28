@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "PasswordGenBot": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "BOT_TOKEN": "8718540397:AAH3rv4xb6YRccdibuoHbqiB-EQk5eHI_4s"
+      }
+    }
+  }
+}
